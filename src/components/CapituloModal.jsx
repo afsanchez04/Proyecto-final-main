@@ -1,5 +1,5 @@
 
-import "../Stylesheets/css.css";
+import "../stylesheets/css.css";
 import "../stylesheets/modal.css"
 
 export const CapituloModal = ({ capitulo, cerrar }) => {
